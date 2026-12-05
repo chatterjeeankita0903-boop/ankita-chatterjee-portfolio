@@ -34,6 +34,16 @@ import flowFiScorecard from "@/assets/projects/flow/fi-scorecard-flow.png.asset.
 import flowLumiere from "@/assets/projects/flow/lumiere-flow.png.asset.json";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Ankita Chatterjee | Product & AI Portfolio" },
+      { name: "description", content: "Explore Ankita Chatterjee's product development, AI agents, analytics dashboards, and product improvement case studies." },
+      { property: "og:title", content: "Ankita Chatterjee | Product & AI Portfolio" },
+      { property: "og:description", content: "Explore product development, AI agents, analytics dashboards, and product improvement case studies by Ankita Chatterjee." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: Portfolio,
 });
 
@@ -79,6 +89,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         flowchart: flowFinclarity.url,
         links: [
           { label: "Live App", href: "https://fin-clarity-smart.lovable.app" },
+          { label: "Walkthrough", href: "https://drive.google.com/file/d/13XaSPxQqcUOM7Y95L9TBYV6HL6F_iJ3G/view?usp=drivesdk" },
           { label: "Deck", href: "https://drive.google.com/file/d/1MOelakAXoaAyprcYse_NVnU24KxHrAuX/view?usp=sharing" },
         ],
       },
@@ -150,7 +161,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         flowchart: flowLumiere.url,
         links: [
           { label: "Live App", href: "https://lumiere-ankita.lovable.app" },
-          { label: "Walkthrough", href: "https://drive.google.com/file/d/1TeaItOd8ICoHOH1zZ-StoEeJrtQ2-hVx/view?usp=sharing" },
+          { label: "Walkthrough", href: "https://drive.google.com/file/d/17cGV93LVHs_O1u0DWX8wRoCwHo_mbzyF/view?usp=drivesdk" },
         ],
       },
     ],
@@ -258,13 +269,13 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         title: "CRED — Product Improvement Case Study",
         description: "Teardown of CRED proposing Spend Analyzer, AI Financial Coach, Financial Stability Score, and predictable gamified rewards to deepen CRED's role as a daily finance companion beyond bill payments.",
         tech: "Product thinking · User segmentation · Prioritization frameworks",
-        links: [{ label: "Deck", href: "https://drive.google.com/file/d/1-uuUZwRhHd0YtLPgWBFh0fLGrDFOtWjP/view?usp=sharing" }],
+        links: [{ label: "Deck", href: "https://drive.google.com/file/d/1PskjXFx8ZxN1MUGktRbuynpzVGu303pX/view?usp=drivesdk" }],
       },
       {
         title: "YouTube — Product Improvement Case Study",
         description: "Product analysis of YouTube focused on the student learner segment, proposing AI Learning Guide, Focus Learning Mode, and end-of-video Q&A to transform YouTube into a structured, habit-forming learning platform.",
         tech: "Product thinking · User segmentation · Prioritization frameworks",
-        links: [{ label: "Deck", href: "https://drive.google.com/file/d/16HtddErYW3npb8_NAgNoJ1z_BFFwsS0v/view?usp=sharing" }],
+        links: [{ label: "Deck", href: "https://drive.google.com/file/d/1pr3hqaPsLQuLC6BO84WfIRRwRdFiFqTt/view?usp=drivesdk" }],
       },
     ],
   },
