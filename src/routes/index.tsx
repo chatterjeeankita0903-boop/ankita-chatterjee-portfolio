@@ -21,6 +21,8 @@ import thumbPbiFi from "@/assets/projects/pbi-fi-scorecard.png";
 import thumbPbiCarInfo from "@/assets/projects/pbi-carinfo.png";
 import thumbPbiBankMarketing from "@/assets/projects/pbi-bank-marketing.png";
 import thumbPbiBankChurn from "@/assets/projects/pbi-bank-churn.png";
+import bankMarketingDashboard from "@/assets/projects/bank-marketing-dashboard.pdf.asset.json";
+import bankCustomerChurnDashboard from "@/assets/projects/bank-customer-churn-dashboard.pdf.asset.json";
 import thumbYoutubeRagFlow from "@/assets/projects/youtube-rag-flow.png.asset.json";
 import thumbMultiAgentRagFlow from "@/assets/projects/multi-agent-rag-flow.png.asset.json";
 import flowEbt from "@/assets/projects/flow/ebt-flow.png.asset.json";
@@ -246,7 +248,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         thumbnail: thumbPbiBankMarketing,
         links: [
           { label: "GitHub", href: "https://github.com/chatterjeeankita0903-boop/Business-Intelligence-and-Strategy-Projects/blob/main/Bank%20Marketing.pbix" },
-          { label: "Dashboard Glimpses", href: "https://1drv.ms/w/c/66052eb9d4e727fc/IQCEU3EfSzxNT73l6qbvGFHEASz0x7o3Zx5URoAO5VgUMKQ?e=1IOk1t" },
+          { label: "Dashboard Glimpses", href: bankMarketingDashboard.url },
         ],
       },
       {
@@ -255,7 +257,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         thumbnail: thumbPbiBankChurn,
         links: [
           { label: "GitHub", href: "https://github.com/chatterjeeankita0903-boop/Business-Intelligence-and-Strategy-Projects/blob/main/Bank%20Customer%20Churn.pbix" },
-          { label: "Dashboard Glimpses", href: "https://1drv.ms/w/c/66052eb9d4e727fc/IQAmjusxZwKUTJ6E9lhMcFMDAf3KZfDAKojUIcnHfDud_2w?e=yh1jnz" },
+          { label: "Dashboard Glimpses", href: bankCustomerChurnDashboard.url },
         ],
       },
     ],
