@@ -21,6 +21,9 @@ import thumbPbiFi from "@/assets/projects/pbi-fi-scorecard.png";
 import thumbPbiCarInfo from "@/assets/projects/pbi-carinfo.png";
 import thumbPbiBankMarketing from "@/assets/projects/pbi-bank-marketing.png";
 import thumbPbiBankChurn from "@/assets/projects/pbi-bank-churn.png";
+import conversationalAiPl from "@/assets/projects/conversational-ai-pl.jpg.asset.json";
+import avaArchitecture from "@/assets/projects/ava-architecture.pdf.asset.json";
+import avaArchitecturePreview from "@/assets/projects/ava-architecture-preview.png.asset.json";
 import bankMarketingDashboard from "@/assets/projects/bank-marketing-dashboard.pdf.asset.json";
 import bankCustomerChurnDashboard from "@/assets/projects/bank-customer-churn-dashboard.pdf.asset.json";
 import thumbYoutubeRagFlow from "@/assets/projects/youtube-rag-flow.png.asset.json";
@@ -64,6 +67,7 @@ type Project = {
   tech?: string;
   thumbnail?: string;
   flowchart?: string;
+  flowchartLink?: string;
   links: { label: string; href: string }[];
 };
 
@@ -74,9 +78,21 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
     icon: Sparkles,
     items: [
       {
+        title: "Conversational AI Personal Loan Journey",
+        description: "A working prototype D2C Conversational AI Personal Loan Journey which replaces the conventional PL journey with a virtual assistant enabled AI journey which addresses the customer queries along with the PL journey. This prototype was created to conduct usability testing of the front end look and feel of the App before finalizing the journey in the Axis Bank platform.",
+        tech: "Lovable · Figma · Agentic AI with MCP",
+        thumbnail: conversationalAiPl.url,
+        flowchart: avaArchitecturePreview.url,
+        flowchartLink: avaArchitecture.url,
+        links: [
+          { label: "Live App", href: "https://conversational-ai-pl.lovable.app" },
+          { label: "Architecture Diagram", href: avaArchitecture.url },
+        ],
+      },
+      {
         title: "Digital PL External Balance Transfer Journey",
         description: "A working prototype D2C Digital journey of Personal Loan External Balance Transfer. External balance transfer is a process of transferring existing Financier's loan to other Financier to get lower interest rate, extra funds, varying tenure etc. This prototype was created to conduct usability testing of the front end look and feel of the App before finalizing the journey in the Axis Bank platform.",
-        tech: "Lovable · Figma",
+        tech: "Lovable · Figma · Doc AI (OCR)",
         thumbnail: thumbEbt,
         flowchart: flowEbt.url,
         links: [
@@ -103,7 +119,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         flowchart: flowOnset.url,
         links: [
           { label: "Live App", href: "https://claude.ai/public/artifacts/1597c430-efb5-4ea5-90b7-6342d89c0f94" },
-          { label: "Deck", href: "https://drive.google.com/file/d/1ynLe1lZyyFlmFxi1pz6xZxsRBI6Y7WV5/view?usp=sharing" },
+          { label: "Deck", href: "https://drive.google.com/file/d/1VhzNJ6Gp4PHHeMMXBwHA8x_S-9DSISYM/view?usp=sharing" },
         ],
       },
       {
@@ -179,7 +195,7 @@ const PROJECT_GROUPS: { id: string; title: string; icon: React.ComponentType<{ c
         tech: "LangChain · OpenAI GPT-4 · YouTube Transcript API · Vector DB · Python",
         thumbnail: thumbYoutubeRagFlow.url,
         links: [
-          { label: "Live App", href: "https://youtube-chatbot.up.railway.app/" },
+          { label: "Live App", href: "https://youtube-transcript-1.lovable.app" },
           { label: "GitHub", href: "https://github.com/chatterjeeankita0903-boop/AI-agents-using-LangChain" },
         ],
       },
@@ -832,19 +848,36 @@ function Projects() {
                                 />
                               </div>
                             </a>
-                            <button
-                              type="button"
-                              onClick={() => setLightbox({ src: p.flowchart!, alt: `${p.title} flowchart` })}
-                              className="group/flow relative flex min-w-0 flex-1 items-center justify-center overflow-hidden rounded-lg border border-border bg-background shadow-md cursor-zoom-in"
-                              aria-label={`Expand ${p.title} flowchart`}
-                            >
-                              <img
-                                src={p.flowchart}
-                                alt={`${p.title} flowchart`}
-                                loading="lazy"
-                                className="h-full w-full object-cover transition-transform duration-500 group-hover/flow:scale-[1.03]"
-                              />
-                            </button>
+                            {p.flowchartLink ? (
+                              <a
+                                href={p.flowchartLink}
+                                target="_blank"
+                                rel="noreferrer noopener"
+                                className="group/flow relative flex min-w-0 flex-1 items-center justify-center overflow-hidden rounded-lg border border-border bg-background shadow-md"
+                                aria-label={`Open ${p.title} architecture PDF`}
+                              >
+                                <img
+                                  src={p.flowchart}
+                                  alt={`${p.title} architecture diagram preview`}
+                                  loading="lazy"
+                                  className="h-full w-full object-contain transition-transform duration-500 group-hover/flow:scale-[1.03]"
+                                />
+                              </a>
+                            ) : (
+                              <button
+                                type="button"
+                                onClick={() => setLightbox({ src: p.flowchart!, alt: `${p.title} flowchart` })}
+                                className="group/flow relative flex min-w-0 flex-1 items-center justify-center overflow-hidden rounded-lg border border-border bg-background shadow-md cursor-zoom-in"
+                                aria-label={`Expand ${p.title} flowchart`}
+                              >
+                                <img
+                                  src={p.flowchart}
+                                  alt={`${p.title} flowchart`}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-500 group-hover/flow:scale-[1.03]"
+                                />
+                              </button>
+                            )}
                           </div>
                         ) : (
                           <a

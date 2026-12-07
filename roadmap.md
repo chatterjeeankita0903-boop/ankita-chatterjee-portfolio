@@ -1,0 +1,3 @@
+- [ ] Ensure Dashboard Glimpses open PDFs in the browser and audit all four links.
+- [ ] Add Conversational AI Personal Loan Journey first in Product improvement and Development Projects with the uploaded app image and clickable architecture PDF preview.
+- [ ] Add Doc AI (OCR) to the Digital PL EBT tech stack and update the Investment Fund Selector deck and YouTube agent live app links.
